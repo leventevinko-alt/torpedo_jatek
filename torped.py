@@ -1,6 +1,6 @@
 import random
 
-alap = 20*["~"]
+alap = 20*["-"]
 
 gen = random.randint(0,16)
 alap[gen] = 1
